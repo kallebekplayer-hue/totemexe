@@ -976,7 +976,7 @@ final class Finishers {
             AABB box = new AABB(beamCenter.x - radius - 1, minY, beamCenter.z - radius - 1,
                     beamCenter.x + radius + 1, c.level.getMaxBuildHeight(), beamCenter.z + radius + 1);
             for (LivingEntity e : c.level.getEntitiesOfClass(LivingEntity.class, box)) {
-                if (e instanceof Player || e == c.target || e == c.totem || !e.isAlive() || Allies.isAlly(c.owner, e)) continue;
+                if (e instanceof Player || e == c.target || !e.isAlive() || Allies.isAlly(c.owner, e)) continue;
                 double dx = e.getX() - beamCenter.x, dz = e.getZ() - beamCenter.z;
                 if (dx * dx + dz * dz > (radius + 0.5) * (radius + 0.5)) continue;
                 CombatUtil.damage(c.owner, c.totem, e, 500.0F);
