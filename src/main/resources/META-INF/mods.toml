@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="nahidwin"
+version="1.0.0"
+displayName="Nah I'd Win Totem"
+logoFile="nahidwin_logo.png"
+authors="Nah I'd Win Team"
+description='''You thought you could kill me? Nah, I'd Win.'''
+
+[[dependencies.nahidwin]]
+    modId="forge"
+    mandatory=true
+    versionRange="[52.1.2,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.nahidwin]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.21.2)"
+    ordering="NONE"
+    side="BOTH"

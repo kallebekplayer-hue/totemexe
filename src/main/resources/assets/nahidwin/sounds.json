@@ -1,0 +1,86 @@
+{
+  "awaken": {
+    "subtitle": "subtitles.nahidwin.awaken",
+    "sounds": [
+      "nahidwin:awaken"
+    ]
+  },
+  "eyes": {
+    "subtitle": "subtitles.nahidwin.eyes",
+    "sounds": [
+      "nahidwin:eyes"
+    ]
+  },
+  "shockwave": {
+    "subtitle": "subtitles.nahidwin.shockwave",
+    "sounds": [
+      "nahidwin:shockwave"
+    ]
+  },
+  "crush": {
+    "subtitle": "subtitles.nahidwin.crush",
+    "sounds": [
+      "nahidwin:crush"
+    ]
+  },
+  "judgment": {
+    "subtitle": "subtitles.nahidwin.judgment",
+    "sounds": [
+      "nahidwin:judgment"
+    ]
+  },
+  "rupture": {
+    "subtitle": "subtitles.nahidwin.rupture",
+    "sounds": [
+      "nahidwin:rupture"
+    ]
+  },
+  "grasp": {
+    "subtitle": "subtitles.nahidwin.grasp",
+    "sounds": [
+      "nahidwin:grasp"
+    ]
+  },
+  "rage": {
+    "subtitle": "subtitles.nahidwin.rage",
+    "sounds": [
+      "nahidwin:rage"
+    ]
+  },
+  "final_charge": {
+    "subtitle": "subtitles.nahidwin.final_charge",
+    "sounds": [
+      "nahidwin:final_charge"
+    ]
+  },
+  "final_blast": {
+    "subtitle": "subtitles.nahidwin.final_blast",
+    "sounds": [
+      "nahidwin:final_blast"
+    ]
+  },
+  "attack": {
+    "subtitle": "subtitles.nahidwin.attack",
+    "sounds": [
+      "nahidwin:attack"
+    ]
+  },
+  "annoyed": {
+    "subtitle": "subtitles.nahidwin.annoyed",
+    "sounds": [
+      "nahidwin:annoyed"
+    ]
+  },
+  "victory": {
+    "subtitle": "subtitles.nahidwin.victory",
+    "sounds": [
+      "nahidwin:victory"
+    ]
+  },
+  "taunt": {
+    "subtitle": "subtitles.nahidwin.taunt",
+    "sounds": [
+      "nahidwin:taunt"
+    ]
+  }
+}

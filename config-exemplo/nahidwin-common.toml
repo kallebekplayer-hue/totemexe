@@ -1,0 +1,77 @@
+[geral]
+# Distancia de deteccao (blocos)
+# intervalo: 4.0 a 64.0
+detectionRadius = 20.0
+# Intensidade dos ataques
+# intervalo: 0.0 a 20.0
+damageMultiplier = 1.0
+# Frequencia das habilidades (2.0 = dobro)
+# intervalo: 0.1 a 5.0
+abilityFrequency = 1.0
+# Duracao do despertar (20 ticks = 1 s)
+# intervalo: 20 a 200
+awakenTicks = 70
+# Invulnerabilidade extra depois do despertar
+# intervalo: 0 a 600
+protectionAfterTicks = 60
+# Tempo que o totem fica ao lado do jogador
+# intervalo: 10 a 3600
+companionSeconds = 90
+# intervalo: 3 a 120
+rageSeconds = 15
+# Limite de alvos por habilidade
+# intervalo: 1 a 128
+maxTargets = 24
+# Nivel de permissao dos comandos de teste (0 = todos)
+# intervalo: 0 a 4
+commandPermissionLevel = 2
+
+[blocos]
+# Rupture pode quebrar blocos da tag nahidwin:breakable
+enabled = true
+dropItems = true
+# intervalo: 0 a 1000
+maxBlocksPerRupture = 60
+
+[aliados]
+# Nunca atacar outros jogadores
+protectAllPlayers = true
+# Nomes de jogadores ou ids de entidades aliadas (ex: "Steve", "minecraft:wolf")
+allies = []
+# Ids de entidades irrelevantes
+ignored = ["minecraft:silverfish", "minecraft:endermite"]
+
+[bosses]
+# Ids extras tratados como boss
+extraBosses = ["minecraft:warden", "minecraft:elder_guardian"]
+# Vida maxima a partir da qual um mob hostil e boss
+# intervalo: 40.0 a 100000.0
+healthThreshold = 100.0
+# Fracao maxima da vida do boss perdida a cada 5 s
+# intervalo: 0.0 a 0.5
+maxPercentPerWindow = 0.12
+
+[recarga_em_segundos]
+# intervalo: 1 a 3600
+soulCrusher = 12
+# intervalo: 1 a 3600
+divineJudgment = 15
+# intervalo: 1 a 3600
+rupture = 14
+# intervalo: 1 a 3600
+eternalGrasp = 18
+# intervalo: 1 a 3600
+wrathOfTheFallen = 45
+
+[cutscene]
+	automatic = true
+	vanishAfter = true
+	craterRadius = 6
+	cooldown = 60
+	# Finais desligados: SMASH, CLAP, SLICE, THROW, HEAD, RAILGUN
+	disabledFinishers = []
+	# O sorteio automatico pode escolher o RAILGUN (destrutivo). Pelo comando ele sempre funciona
+	automaticRailgun = false
+	# Raio do circulo evaporado pelo railgun, ate a bedrock (0 = so visual)
+	railgunRadius = 11
+	railgunDestroysTerrain = true

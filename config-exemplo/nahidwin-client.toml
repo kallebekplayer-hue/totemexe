@@ -1,0 +1,9 @@
+# Tremor, zoom e foco da camera
+cameraEffects = true
+# intervalo: 0.0 a 3.0
+shakeIntensity = 1.0
+# Escurecimento, nevoa, distorcao e clarao
+screenEffects = true
+# Volume dos sons do mod
+# intervalo: 0.0 a 1.0
+soundVolume = 1.0
