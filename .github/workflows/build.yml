@@ -1,0 +1,56 @@
+name: Compilar Nah I'd Win Totem
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - name: Baixar código
+        uses: actions/checkout@v4
+
+      - name: Configurar Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Dar permissão de execução ao Gradle Wrapper
+        run: chmod +x ./gradlew
+
+      - name: Verificar Java
+        run: |
+          echo "JAVA_HOME=$JAVA_HOME"
+          java -version
+          ./gradlew --version
+
+      - name: Compilar (com novas tentativas para falhas de rede)
+        shell: bash
+        run: |
+          chmod +x ./gradlew
+          for attempt in 1 2 3; do
+            echo "Tentativa $attempt de 3"
+            if ./gradlew build --no-daemon --stacktrace \
+              -Dorg.gradle.internal.http.connectionTimeout=120000 \
+              -Dorg.gradle.internal.http.socketTimeout=120000; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "A compilação falhou; aguardando 30 segundos antes de tentar novamente..."
+              sleep 30
+            fi
+          done
+          exit 1
+
+      - name: Enviar JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: nahidwin-jar
+          path: build/libs/*.jar
+          if-no-files-found: error
